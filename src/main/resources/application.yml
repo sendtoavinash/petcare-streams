@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: petcare-streams
+  redis:
+    host: localhost
+    port: 6379
+    timeout: 2000ms
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://auth.example.com
+
+salesforce:
+  api:
+    url: https://api.salesforce.com
+
+server:
+  port: 8083
+
+logging:
+  level:
+    com.avinash.petcare: DEBUG
